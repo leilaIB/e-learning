@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<courses>
+    <course id="1">
+        <title>Introduction à XML</title>
+        <category>Développement Web</category>
+        <author>Prof. Dakuna Aurora</author>
+        <description>Apprendre les bases de XML, XSLT et XPath pour structurer et transformer des données.</description>
+        <duration>40 heures</duration>
+        <content>
+            Ce cours couvre les fondamentaux de XML incluant la syntaxe, les schémas XSD, les transformations XSLT et les requêtes XPath.
+        </content>
+    </course>
+    
+    <course id="2">
+        <title>XPath pour débutants</title>
+        <category>Backend</category>
+        <author>Prof. Amina Tazi</author>
+        <description>Apprendre à naviguer et interroger des documents XML à l’aide du langage XPath.</description>
+        <duration>30 heures</duration>
+        <content>
+            Ce cours a pour objectif d’initier l’étudiant au langage XPath et à son utilisation pour naviguer et interroger des documents XML. 
+            Il commence par une présentation générale de XPath, son rôle et son importance dans la manipulation des données XML.
+            
+            Le cours aborde ensuite les notions fondamentales de XPath, notamment la structure d’un document XML, les nœuds, les éléments, les attributs et la hiérarchie des données. 
+            L’étudiant apprend à utiliser les chemins XPath absolus et relatifs afin d’accéder précisément aux éléments souhaités dans un document XML.
+            
+            Une partie importante du cours est consacrée à la sélection des données à l’aide d’expressions XPath. 
+            Cette section explique comment sélectionner des éléments, des attributs et des valeurs textuelles, ainsi que l’utilisation des filtres et des conditions pour affiner les recherches.
+            
+            Le cours présente également les opérateurs XPath (comparaison, logique et arithmétique) et les fonctions de base telles que count(), contains() et text(), à travers des exemples simples et progressifs.
+            
+            Enfin, le cours met en pratique l’utilisation de XPath dans des cas concrets, notamment en combinaison avec XML et XSLT, afin de montrer comment XPath permet d’extraire efficacement des données dans des applications web et des systèmes d’échange d’informations.
+            </content>
+    </course>
+    
+    <course id="3">
+        <title>XSLT : Transformer XML en HTML</title>
+        <category>Frontend</category>
+        <author>Prof. Amina Tazi</author>
+        <description>Apprendre à transformer des documents XML en d’autres formats à l’aide du langage XSLT.</description>
+        <duration>25 heures</duration>
+        <content>
+            Ce cours a pour objectif d’initier l’étudiant au langage XSLT (eXtensible Stylesheet Language Transformations) et à son rôle dans la transformation des documents XML. 
+            Il débute par une introduction aux principes fondamentaux de XSLT et à son importance dans la génération de contenus dynamiques à partir de données structurées.
+            
+            Le cours présente ensuite la structure d’une feuille de style XSLT, les notions de templates, de règles de correspondance (match) et l’utilisation de XPath pour sélectionner les données à transformer. 
+            L’étudiant apprend à appliquer des transformations simples pour convertir un document XML en HTML ou en un autre document XML.
+            
+            Une attention particulière est accordée aux instructions XSLT les plus courantes telles que for-each, value-of et apply-templates, ainsi qu’à l’utilisation des conditions pour contrôler l’affichage des données.
+            
+            Le cours aborde également la gestion des paramètres, l’organisation des feuilles de style et les bonnes pratiques d’écriture afin de produire des transformations claires et maintenables.
+            
+            Enfin, des exemples pratiques permettent de comprendre comment XSLT, combiné à XML et XPath, est utilisé dans des applications web et des systèmes d’échange de données pour produire des résultats structurés et lisibles.
+            </content>
+    </course>
+    
+    <course id="4">
+        <title>XSLT Avancé</title>
+        <category>Développement Web</category>
+        <author>Prof. Amina Tazi</author>
+        <description>Transformations XSLT complexes pour générer du HTML dynamique à partir de XML.</description>
+        <duration>15 heures</duration>
+        <content>
+            Templates XSLT, boucles for-each, conditions, paramètres et génération de pages web complètes.
+            Ce cours a pour objectif d’initier l’étudiant aux bases des technologies XML utilisées pour la structuration, la validation, la recherche et la transformation des données.
+            
+            Le cours commence par une introduction générale à XML (eXtensible Markup Language), en expliquant son rôle, ses avantages et ses domaines d’utilisation. Les notions fondamentales sont abordées de manière progressive : structure d’un document XML, déclaration XML, élément racine, balises, sous-éléments, attributs, règles de syntaxe et bonnes pratiques d’écriture d’un document XML bien formé.
+            
+            Ensuite, le cours traite la validation des documents XML à l’aide des schémas XSD (XML Schema Definition). L’étudiant apprend comment définir la structure d’un document XML, imposer des types de données (string, integer, date, etc.), préciser les éléments obligatoires et optionnels, et vérifier la conformité d’un fichier XML par rapport à un schéma XSD.
+            
+            Une partie importante du cours est consacrée à XPath. Cette section explique comment naviguer dans un document XML et sélectionner des éléments, des attributs ou des valeurs à l’aide d’expressions XPath simples et avancées. Des exemples pratiques sont présentés pour illustrer les chemins absolus, relatifs, les filtres et les conditions.
+            
+            Le cours aborde ensuite XSLT (eXtensible Stylesheet Language Transformations), qui permet de transformer un document XML en un autre format tel que HTML ou un autre XML. Les concepts de base sont expliqués : feuilles de style XSLT, templates, instructions de sélection, boucles, conditions et utilisation de XPath dans XSLT.
+
+Enfin, le cours met en évidence la relation entre XML, XSD, XPath et XSLT à travers des exemples concrets, montrant comment ces technologies travaillent ensemble dans des applications réelles, notamment dans les services web et les systèmes d’échange de données.
+        </content>
+    </course>
+</courses>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+    <student id="1">
+        <name>Leila IBNITTOU</name>
+        <email>leilaibnittou@student.ma</email>
+        <password>123456</password>
+        <level> Master 1</level>
+        <bio>Étudiante passionné par le développement web</bio>
+    </student>
+    
+    <student id="2">
+        <name>Fatima Zahra</name>
+        <email>fatima@student.ma</email>
+        <password>azerty</password>
+        <level>Licence 1</level>
+        <bio>Spécialisée en intelligence artificielle</bio>
+    </student>
+    
+    <student id="3">
+        <name>Youssef Bennani</name>
+        <email>youssef@student.ma</email>
+        <password>pass123</password>
+        <level>Licence 2</level>
+        <bio>Intéressé par la cybersécurité</bio>
+    </student>
+</students>
